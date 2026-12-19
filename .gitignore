@@ -1,0 +1,25 @@
+# Java / Spring Boot
+**/target/
+*.class
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+application-local.properties
+
+# IDE files
+.metadata/
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log

@@ -1,0 +1,263 @@
+/* GLOBAL DESIGN */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f7f8ff;
+  color: #202044;
+}
+
+/* NAVIGATION BAR */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 18px 7% !important;
+  box-shadow: 0 4px 20px rgba(35, 40, 100, 0.07);
+}
+
+nav h2 {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #454568;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #4169e1;
+}
+
+nav button {
+  border: none;
+  border-radius: 9px;
+  padding: 11px 22px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #4169e1;
+  color: white;
+  transition: 0.3s;
+}
+
+nav button:hover {
+  background: #293fa8;
+  transform: translateY(-2px);
+}
+
+/* HERO SECTION */
+#home {
+  min-height: 580px;
+  background:
+    radial-gradient(circle at 85% 20%, #e2e8ff 0, transparent 30%),
+    linear-gradient(120deg, #f8f9ff, #eef1ff);
+  padding: 90px 8% !important;
+  gap: 50px !important;
+}
+
+#home h1 {
+  font-size: clamp(38px, 5vw, 58px) !important;
+  line-height: 1.2;
+  letter-spacing: -2px;
+  margin: 20px 0;
+}
+
+#home p {
+  font-size: 16px;
+}
+
+#home button {
+  width: auto !important;
+  padding: 14px 24px !important;
+  border-radius: 9px !important;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+#home button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(65, 105, 225, 0.2);
+}
+
+#home > div:last-child {
+  min-width: 280px !important;
+  max-width: 340px;
+  padding: 45px 35px !important;
+  border: 1px solid #dfe5ff;
+  box-shadow: 0 20px 50px rgba(55, 70, 150, 0.1);
+}
+
+#home > div:last-child h1 {
+  font-size: 55px !important;
+}
+
+#home > div:last-child h2 {
+  font-size: 22px;
+  margin: 15px 0;
+}
+
+#home > div:last-child progress {
+  width: 100%;
+  height: 12px;
+  accent-color: #4169e1;
+}
+
+/* STATISTICS */
+#home > div:first-child > div:last-child {
+  gap: 55px !important;
+}
+
+#home > div:first-child > div:last-child h2 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+/* POPUP OVERLAY */
+input,
+select {
+  font-family: inherit;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #4169e1 !important;
+  box-shadow: 0 0 0 3px rgba(65, 105, 225, 0.1);
+}
+
+/* BUTTON ANIMATION */
+button {
+  transition: all 0.3s ease;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  nav > div {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px !important;
+  }
+
+  #home {
+    padding: 55px 6% !important;
+    text-align: center;
+  }
+
+  #home h1 {
+    font-size: 38px !important;
+  }
+
+  #home > div:first-child > div:last-child {
+    justify-content: center;
+    gap: 25px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  nav h2 {
+    font-size: 24px;
+  }
+
+  #home h1 {
+    font-size: 32px !important;
+  }
+
+  #home > div:last-child {
+    width: 100%;
+  }
+}
+/* POPULAR COURSES */
+
+.courses-section {
+  padding: 80px 8%;
+  background: #ffffff;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading p {
+  color: #4169e1;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  margin: 15px 0;
+  color: #202044;
+}
+
+.section-heading span {
+  color: #777;
+}
+
+.course-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.course-card {
+  padding: 30px;
+  background: #f8f9ff;
+  border: 1px solid #e6eaff;
+  border-radius: 18px;
+  transition: 0.3s;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 35px rgba(65, 105, 225, 0.12);
+}
+
+.course-icon {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.course-card h3 {
+  margin-bottom: 12px;
+}
+
+.course-card p {
+  color: #777;
+  line-height: 1.7;
+}
+
+.course-info {
+  margin: 20px 0;
+  color: #4169e1;
+  font-size: 14px;
+}
+
+.course-card button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #4169e1;
+  color: white;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .course-container {
+    grid-template-columns: 1fr;
+  }
+}
